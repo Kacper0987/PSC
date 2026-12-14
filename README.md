@@ -10,7 +10,7 @@
 | HDL | Verilog |
 | Development Environment | Active-HDL |
 | Hardware Platform | AMD |
-| FPGA Device | Sparta |
+| FPGA Device | Spartan-7 |
 | Project Status | Planned |
 
 ## 2. Project Overview
@@ -32,9 +32,9 @@ Short-pulses generator including PWM and Sigma-delta converter with adjustable d
 
 ### Technical Requirements
 
-- System clock frequency: TBA
-- Input interfaces: TBA
-- Output interfaces: TBA
+- System clock frequency: 100MHz
+- Input interfaces: Switches
+- Output interfaces: Diodes, GPIO
 - External peripherals: TBA
 - Other constraints: TBA
 
@@ -71,7 +71,7 @@ Include:
 | Flip-flop utilization | TBD |
 | Block RAM utilization | TBD |
 | DSP utilization | TBD |
-| Target clock frequency | TBD |
+| Target clock frequency | 100MHz |
 | Worst Negative Slack (WNS) | TBD |
 | Timing constraints met | Yes / No |
 
