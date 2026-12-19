@@ -1,0 +1,1 @@
+-o C:/Users/kacpe/Documents/GitHub/PSCProjekt/compile -lc C:/Users/kacpe/Documents/GitHub/PSCProjekt/library.cfg -fl C:/Users/kacpe/Documents/GitHub/PSCProjekt/projlib.cfg -pli "C:/Aldec/Active-HDL-15-x64/bin/systf.dll" -O2 -l ARTIX7 -sve -msg 5 -sv2k17 -work ProjectGen C:/Users/kacpe/Documents/GitHub/PSCProjekt/src/TestBench/PWM_TB.v 
