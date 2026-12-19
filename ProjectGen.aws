@@ -1,0 +1,8 @@
+[Version]
+Version=15.0
+[Designs]
+ProjectGen=ProjectGen.adf
+[Settings]
+Active=ProjectGen
+[Expand]
+projectgen=1
