@@ -41,7 +41,7 @@ initial
 	$monitor($realtime,,"ps %h %h %h %h ",CLK,D,CE,Q);
 	  initial begin
         CLK = 1'b0;
-        forever #5 CLK = ~CLK;
+        forever #1 CLK = ~CLK;
     end
     initial begin
         CE = 1'b0;

@@ -6,3 +6,8 @@ ProjectGen=ProjectGen.adf
 Active=ProjectGen
 [Expand]
 projectgen=1
+[Browser]
+sort=order
+mode=none
+[Order]
+order=1

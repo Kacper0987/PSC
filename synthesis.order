@@ -1,2 +1,5 @@
 i<>.\src\PWM.v
 i<>.\src\TestBench\PWM_TB.v
+i<>.\src\SD.v
+i<>.\src\TestBench\SD_PWM_TB.v
+i<>.\src\TestBench\SD_TB.v

@@ -40,12 +40,18 @@ VerilogDirsChanged=1
 ARTIX7=
 [Files]
 /PWM.v=-1
+/SD.v=-1
 TestBench/PWM_TB.v=-1
 TestBench/PWM_TB_runtest.do=-1
+TestBench/SD_TB.v=-1
+TestBench/SD_TB_runtest.do=-1
 [Files.Data]
 .\src\PWM.v=Verilog Source Code
+.\src\SD.v=Verilog Source Code
 .\src\TestBench\PWM_TB.v=Verilog Test Bench
 .\src\TestBench\PWM_TB_runtest.do=Macro
+.\src\TestBench\SD_TB.v=Verilog Test Bench
+.\src\TestBench\SD_TB_runtest.do=Macro
 [LocalVerilogSets]
 VerilogLanguage=9
 WarningPrnLevel=1
@@ -63,3 +69,7 @@ identifiers_to_uppercase=0
 timescale/enable=0
 [Groups]
 TestBench=1
+[HierarchyViewer]
+HierarchyInformation=
+ShowHide=ShowTopLevel
+Selected=

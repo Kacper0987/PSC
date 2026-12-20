@@ -1,2 +1,4 @@
 .\src\PWM.v
+.\src\SD.v
 .\src\TestBench\PWM_TB.v
+.\src\TestBench\SD_TB.v

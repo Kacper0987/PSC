@@ -11,12 +11,10 @@ always@(negedge CLK)begin
 	if(CE) begin
 		if(i>7'd99)begin
 			i = 7'd0;
-			Q <=(i<D)?1'b1:1'b0;
 		end
-		else begin
-			i = i +1;
-			Q <=((i+7'd1)<D)?1'b1:1'b0;
-		end	  
+		else i = i +1;
+		Q <=((i+7'd1)<D)?1'b1:1'b0;
+			  
 		end
 	end
 endmodule
