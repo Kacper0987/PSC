@@ -11,7 +11,7 @@
 | Development Environment | Active-HDL |
 | Hardware Platform | AMD |
 | FPGA Device | Spartan-7 |
-| Project Status | Planned |
+| Project Status | In Progress |
 
 ## 2. Project Overview
 
@@ -24,7 +24,8 @@ Short-pulses generator including PWM and Sigma-delta converter with adjustable d
 - Implementation of PWM converter
 - Implementation of Sigma-delta converter
 - Adjustable duty cycle controled by switches
-- clock prescaler and debouncer
+- adjustable clock prescaler
+- debouncer
 ### Optional Features
 
 - 7-seg display for displaying current duty cycle
@@ -49,7 +50,7 @@ and the interfaces between them.
 |---|---|
 | `Main` | Module connecting other modules together  |
 | `PWM` | PWM generator based on counting clock cycles |
-| `SigDel` | Sigma-delta generator based on slicing PWM generator |
+| `SD` | Sigma-delta generator based on slicing PWM generator |
 | `Prescaler` | Slowing down clock for user interface |
 | `Debouncer` | Debouncing |
 ## 5. Simulation and Verification
