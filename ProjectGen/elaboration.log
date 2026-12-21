@@ -1,4 +1,4 @@
-Active-HDL 15.0.260.9131 2026-12-20 22:52:12
+Active-HDL 15.0.260.9131 2026-12-21 21:51:50
 
 Elaboration top modules:
 Verilog Module                PWM_tb
@@ -16,9 +16,3 @@ Library                 | Comment
 ------------------------------------------------------------------------------------------------
 projectgen              | None
 ------------------------------------------------------------------------------------------------
-
-
-Simulation Options: asim -O5 +access +r +m+PWM_tb PWM_tb
-
-
-The performance of simulation is reduced. Version EDU Edition

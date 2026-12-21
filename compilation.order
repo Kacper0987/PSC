@@ -1,4 +1,6 @@
 .\src\PWM.v
 .\src\SD.v
+.\src\GENs.v
+.\src\Prescaler.v
 .\src\TestBench\PWM_TB.v
 .\src\TestBench\SD_TB.v
